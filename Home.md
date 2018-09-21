@@ -1,9 +1,9 @@
 ## Safe Init
 
 - ✅ inter-class checking
-- ✅ intra-class checking
-- ✅ inner-outer checking
-- ✅ parent-child interaction
+- ✅ intra-class analysis
+- ✅ inner-outer analysis
+- ✅ parent-child checking
 
 ## Problems
 
