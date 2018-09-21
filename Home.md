@@ -1,5 +1,7 @@
 ## Safe Init
 
+Lexical scope as analysis boundary
+
 - ✅ inter-class checking
 - ✅ intra-class analysis
 - ✅ inner-outer analysis
