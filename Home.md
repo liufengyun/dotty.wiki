@@ -1,7 +1,5 @@
 ## Safe Init
 
-✅ = done | 🔶 = in progress | ❤️ = planned
-
 - ✅ inter-class checking
 - ✅ intra-class checking
 - ✅ inner-outer checking
@@ -9,8 +7,8 @@
 
 ## Problems
 
-- Tedious annotations for parent-child interaction
-- Performance problem with deeply nested branches
+- 😠 Tedious annotations for parent-child interaction
+- 😠 Performance problem with deeply nested branches
 
 ## Todos
 
