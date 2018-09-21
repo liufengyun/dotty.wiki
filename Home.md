@@ -3,7 +3,7 @@
 - ✅ inter-class checking
 - ✅ intra-class analysis
 - ✅ inner-outer analysis
-- ✅ parent-child checking
+- ✅ parent-child checking ~~> analysis?
 
 ## Problems
 
