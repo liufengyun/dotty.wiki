@@ -10,7 +10,7 @@ Lexical scope as analysis boundary
 ## Problems
 
 - 😠 Tedious annotations for parent-child interaction
-- 😠 Performance problem with deeply nested branches
+- 😠 Performance problem with deeply nested branches (`Flags.scala`)
 
 ## Todos
 
