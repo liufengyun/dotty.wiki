@@ -9,6 +9,7 @@ Lexical scope as analysis boundary
 
 ## Problems
 
+- 😠 Conditional filled: `val x = new C(m => this.y)`
 - 😠 Tedious annotations for parent-child interaction
 - 😠 Performance problem with deeply nested branches (`Flags.scala`)
 
