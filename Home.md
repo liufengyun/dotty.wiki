@@ -7,6 +7,10 @@ Lexical scope as analysis boundary
 - ✅ inner-outer analysis
 - ✅ parent-child checking ~~> analysis?
 
+## Todos
+
+- [ ] change `filled/partial` on methods to `init`
+
 ## Problems
 
 - 😠 Conditional filled: `val x = new C(m => this.y)`
