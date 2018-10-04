@@ -9,7 +9,7 @@ Lexical scope as analysis boundary
 
 ## Todos
 
-- [?] change `filled/partial` on methods to `init`
+- [ ] change `filled/partial` on methods to `init`
 - [ ] support `super`
 
 ## Problems
