@@ -11,6 +11,7 @@ Lexical scope as analysis boundary
 
 - [ ] change `filled/partial` on methods to `init`
 - [x] support `super`
+- [ ] context approximation
 - [ ] annotation inference
 
 ## Problems
