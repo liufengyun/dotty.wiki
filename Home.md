@@ -7,12 +7,14 @@ Lexical scope as analysis boundary
 - ✅ inner-outer analysis
 - ✅ parent-child checking ~~> analysis?
 
-## Todos
+## V3 Todos
 
 - [ ] change `filled/partial` on methods to `init`
 - [x] support `super`
 - [ ] context approximation
-- [ ] annotation inference
+- [ ] annotation inference for fields
+- [ ] annotation inference for inner class
+- [ ] support conditional `filled`
 
 ## Problems
 
