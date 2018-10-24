@@ -12,7 +12,7 @@ Lexical scope as analysis boundary
 - [x] change `filled/partial` on methods to `init`
 - [x] support `super`
 - [ ] context abstraction
-- [x] annotation inference for fields
+- [x] annotation inference for fields (😠sensitive to compilation ordering)
 - [ ] annotation inference for inner class
 - [ ] support conditional `filled`
 
