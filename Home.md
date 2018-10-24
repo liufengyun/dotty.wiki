@@ -9,10 +9,10 @@ Lexical scope as analysis boundary
 
 ## V3 Todos
 
-- [ ] change `filled/partial` on methods to `init`
+- [x] change `filled/partial` on methods to `init`
 - [x] support `super`
 - [ ] context approximation
-- [ ] annotation inference for fields
+- [x] annotation inference for fields
 - [ ] annotation inference for inner class
 - [ ] support conditional `filled`
 
