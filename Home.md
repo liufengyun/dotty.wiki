@@ -14,7 +14,7 @@ Lexical scope as analysis boundary
 - [ ] context abstraction
 - [x] annotation inference for fields (😠sensitive to compilation ordering)
 - [ ] annotation inference for inner class
-- [ ] support conditional `filled`
+- [ ] support conditional `full`
 
 ## Problems
 
