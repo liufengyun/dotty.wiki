@@ -16,6 +16,7 @@ Lexical scope as analysis boundary
 - [ ] annotation inference for inner class
 - [ ] support conditional `full`
 - [ ] enforce that parameters & return of dynamic calls must be `full`
+    - [ ] no need to go through dynamic calls, they are boundary methods
 
 ## Problems
 
