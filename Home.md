@@ -15,6 +15,7 @@ Lexical scope as analysis boundary
 - [x] annotation inference for fields (😠sensitive to compilation ordering)
 - [ ] annotation inference for inner class
 - [ ] support conditional `full`
+- [ ] enforce that parameters & return of dynamic calls must be `full`
 
 ## Problems
 
