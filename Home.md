@@ -23,7 +23,7 @@ Lexical scope as analysis boundary
 - Internal interface: analysis, no param/result checking 
 - External interface: typing, param/result checking
 
-_Dynamic calls_ are external interface, as well as all _constructor_ params, even for inner classes.
+_Dynamic calls_ and `init methods` are external interfaces, as well as all _constructor_ params, even for inner classes.
 
 ## Problems
 
