@@ -18,6 +18,13 @@ Lexical scope as analysis boundary
 - [ ] enforce that parameters & return of dynamic calls must be `full`
     - [ ] no need to go through dynamic calls, they are boundary methods
 
+## Insights
+
+- Internal interface: analysis, not param/result checking 
+- External interface: typing, param/result checking
+
+_Dynamic calls_ are external interface, as well as all _constructor_ params, even for inner classes.
+
 ## Problems
 
 - 😠 Conditional filled: `val x = new C(m => this.y)`
