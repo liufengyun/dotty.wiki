@@ -17,6 +17,7 @@ Lexical scope as analysis boundary
 - [ ] support conditional `full`
 - [ ] enforce that parameters & return of dynamic calls must be `full`
     - [ ] no need to go through dynamic calls, they are boundary methods
+- [x] class parameters can only be overridden with class parameters with a hotter value.
 
 ## Insights
 
