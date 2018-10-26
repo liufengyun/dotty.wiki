@@ -14,9 +14,9 @@ Lexical scope as analysis boundary
 - [ ] context abstraction
 - [x] annotation inference for fields (😠sensitive to compilation ordering)
 - [ ] annotation inference for inner class
-- [ ] support conditional `full`
-- [ ] enforce that parameters & return of dynamic calls must be `full`
-    - [ ] no need to go through dynamic calls, they are boundary methods
+- [x] support conditional `full`
+- [x] enforce that parameters & return of dynamic calls must be `full`
+    - [x] no need to go through dynamic calls, they are boundary methods
 - [x] class parameters can only be overridden with class parameters with a hotter value.
 
 ## Insights
