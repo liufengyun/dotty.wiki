@@ -25,6 +25,8 @@ Lexical scope as analysis boundary
 
 _Dynamic calls_ and `init methods` are external interfaces, as well as all _constructor_ params, even for inner classes.
 
+Class parameters can only be overridden with class parameters with a hotter value.
+
 ## Problems
 
 - 😠 Conditional filled: `val x = new C(m => this.y)`
