@@ -19,7 +19,7 @@ Lexical scope as analysis boundary
     - [x] no need to go through dynamic calls, they are boundary methods
 - [x] class parameters can only be overridden with class parameters with a hotter value.
 
-## Insights
+## Internal vs. External Interfaces
 
 - Internal interface: analysis, no param/result checking 
 - External interface: typing, param/result checking
@@ -27,6 +27,12 @@ Lexical scope as analysis boundary
 _Dynamic calls_ and `init methods` are external interfaces, as well as all _constructor_ params, even for inner classes.
 
 Class parameters can only be overridden with class parameters with a hotter value.
+
+## Descriptive vs. Prescriptive
+
+In overriding, make `cold/warm` descriptive, while `init` prescriptive.
+
+Selection on `this` can benefit from dynamic descriptive annotation, external selection can only benefit from prescriptive and static descriptive annotation.
 
 ## Problems
 
