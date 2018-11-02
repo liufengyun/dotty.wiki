@@ -47,6 +47,8 @@ The problem with the first one is that it is too conservative, it will make most
 
 The problem with the second is the annoyance with abstract fields -- the designer of the field may have no idea how the fields will be used. However, it seems possible to treat the temperature of abstract fields as unknown. Overriding concrete fields are rare and a bad practice in Scala, can be warned always if the temperature changes.
 
+Not an issue if we only allow leak object as `hot` or `cold`. Inside class scope, the object carries the detailed type of the object and propagate it over.
+
 ## Problems
 
 - 😠 Conditional filled: `val x = new C(m => this.y)`
