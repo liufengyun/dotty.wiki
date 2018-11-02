@@ -34,6 +34,19 @@ In overriding, make `cold/warm` descriptive, while `init` prescriptive.
 
 Selection on `this` can benefit from dynamic descriptive annotation, external selection can only benefit from prescriptive and static descriptive annotation.
 
+## Field Overriding
+
+This breaks the access rules of warm objects -- as the temperature of an overriding field may be lower.
+
+Two options:
+
+1. treat field accessors as method calls
+2. implementing/overriding fields must be monotone
+
+The problem with the first one is that it is too conservative, it will make most fields inaccessible unless an explicit `@init` is used.
+
+The problem with the second is the annoyance with abstract fields -- the designer of the field may have no idea how the fields will be used. However, it seems possible to treat the temperature of abstract fields as unknown. Overriding concrete fields are rare and a bad practice in Scala, can be warned always if the temperature changes.
+
 ## Problems
 
 - 😠 Conditional filled: `val x = new C(m => this.y)`
