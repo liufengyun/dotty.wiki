@@ -49,6 +49,20 @@ The problem with the second is the annoyance with abstract fields -- the designe
 
 Not an issue if we only allow leak object as `hot` or `cold`. Inside class scope, the object carries the detailed type of the object and propagate it over.
 
+## Why goes into inner class
+
+```Scala
+class Outer  {
+  class Inner {
+    def f(): Int = Outer.this.foo
+  }
+
+  def foo: Int = ???
+
+  val inner = new Inner // needs to follow `init` to check whether it's safe to call constructor
+}
+```
+
 ## Problems
 
 - 😠 Conditional filled: `val x = new C(m => this.y)`
