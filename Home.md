@@ -20,6 +20,7 @@ Lexical scope as analysis boundary
 - [x] class parameters can only be overridden with class parameters with a hotter value.
 - [ ] unchecked by-name to support lazylist
 - [ ] 2nd constructor
+- [ ] don't warn for Java: GUI programming has a lot of such code.
 
 ## Internal vs. External Interfaces
 
