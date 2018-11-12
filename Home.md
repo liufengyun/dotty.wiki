@@ -19,6 +19,7 @@ Lexical scope as analysis boundary
     - [x] no need to go through dynamic calls, they are boundary methods
 - [x] class parameters can only be overridden with class parameters with a hotter value.
 - [ ] unchecked by-name to support lazylist
+- [ ] 2nd constructor
 
 ## Internal vs. External Interfaces
 
