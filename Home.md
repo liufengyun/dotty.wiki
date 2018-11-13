@@ -22,6 +22,7 @@ Lexical scope as analysis boundary
 - [ ] 2nd constructor
 - [x] don't warn for Java: GUI programming has a lot of such code. `getClass` is OK, `equals` and `toString` may be problematic in rare cases.
 - [ ] check variance of annotations in overriding
+- [ ] check all methods that have annotations on param types
 
 ## Internal vs. External Interfaces
 
